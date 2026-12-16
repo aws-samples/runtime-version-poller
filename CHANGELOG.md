@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.4 (2026-12-16)
+
+- `target` lets CloudWatch Logs in `sa-west-1`, a new opt-in region, deliver `INIT_START` lines, like the other opt-in regions. To poll `sa-west-1`, enable it, update the target stack in `us-east-1`, then deploy the account policy, function and update stacks there.
+
 ## v2.0.3 (2026-11-23)
 
 - `target` and `update` run on `nodejs26.x`, the newest GA Node.js runtime (GA 20 Nov 2026). Update the target stack in `us-east-1` and the update stack in each region.
