@@ -258,7 +258,8 @@
                 "eu-south-2",
                 "eu-central-2",
                 "il-central-1",
-                "mx-central-1"
+                "mx-central-1",
+                "sa-west-1"
             ],
             {
                 "MyOptInPermission&{Region}": {
