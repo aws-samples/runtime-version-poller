@@ -226,7 +226,6 @@
         },
         "MyPermission": {
             "Type": "AWS::Lambda::Permission",
-            "DependsOn": "MyFunction",
             "Properties": {
                 "Action": "lambda:InvokeFunction",
                 "FunctionName": {
@@ -263,7 +262,6 @@
             {
                 "MyOptInPermission&{Region}": {
                     "Type": "AWS::Lambda::Permission",
-                    "DependsOn": "MyFunction",
                     "Properties": {
                         "Action": "lambda:InvokeFunction",
                         "FunctionName": {
