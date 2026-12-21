@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.0.4 (2026-12-21)
+
+- `target`: drop the redundant `DependsOn: MyFunction` from its Lambda permissions; their `Fn::GetAtt` already orders them after the function. No resource changes.
+- README: list `sa-west-1` under Unavailable Regions until CloudWatch Logs supports account policies there.
+
 ## v2.0.3 (2026-11-23)
 
 - `target` and `update` run on `nodejs26.x`, the newest GA Node.js runtime (GA 20 Nov 2026). Update the target stack in `us-east-1` and the update stack in each region.

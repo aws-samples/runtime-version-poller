@@ -78,6 +78,7 @@ This solution supports deployment to all commercial AWS regions except those lis
 
 - **me-south-1** (Middle East - Bahrain) is not supported.
 - **me-central-1** (Middle East - UAE) is not supported. `target` does not grant it permission to deliver logs.
+- **sa-west-1** is not supported yet. CloudWatch Logs there does not support account policies, so the `accountpolicy` template cannot deploy.
 
 **Note**: In a region where `AWS::Logs::AccountPolicy` is not available, you can still deploy the function and update templates but will need to configure log subscriptions manually or use alternative approaches instead of the Account Policy template.
 
